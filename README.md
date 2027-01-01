@@ -32,17 +32,17 @@ Still ₹500. That's [FinCore](https://github.com/Sparsshhh/Fincore-App), just b
 
 <a href="https://github.com/Sparsshhh/Fincore-App"><img src="assets/fincore.svg" width="100%" alt="FinCore: Send is pressed twice, and the money moves once."></a>
 
-**[FinCore](https://github.com/Sparsshhh/Fincore-App)** is a digital wallet that won't pay twice. Every rupee is written down in two places, and 438 backend tests try to make the books disagree. It runs on demo money.<br>
-<sub>Java 21, Spring Boot, MySQL, React, TypeScript</sub>
+**[FinCore](https://github.com/Sparsshhh/Fincore-App)** is a digital wallet that won't pay twice. Every rupee is written down in two places, and 438 backend tests try to make the books disagree. Four more use a real browser to press Confirm too often, lose the reply, overspend and type nonsense. It runs on demo money.<br>
+<sub>Java 21, Spring Boot, MySQL, React, TypeScript, Playwright</sub>
 
 <a href="https://github.com/Sparsshhh/journalApp"><img src="assets/journal.svg" width="100%" alt="Journal: a diary entry scrambles itself before it is saved."></a>
 
 **[Journal](https://github.com/Sparsshhh/journalApp)** is a private diary. Each person's entries are encrypted with their own key before they're saved, so a stolen database reads like the picture above.<br>
 <sub>Java 25, Spring Boot, Spring Security, MongoDB</sub>
 
-<a href="https://github.com/Sparsshhh/Claude-Productivity-Whip"><img src="assets/ringmaster.svg" width="100%" alt="Ringmaster: a tiny circus man who cracks his whip as the wait gets longer."></a>
+<a href="https://github.com/Sparsshhh/ringmaster"><img src="assets/ringmaster.svg" width="100%" alt="Ringmaster: a tiny circus man who cracks his whip as the wait gets longer."></a>
 
-**[Ringmaster](https://github.com/Sparsshhh/Claude-Productivity-Whip)** lives on a Mac's screen and loses his temper when Claude Code takes too long, so I don't have to.<br>
+**[Ringmaster](https://github.com/Sparsshhh/ringmaster)** lives on a Mac's screen and loses his temper when Claude Code takes too long, so I don't have to.<br>
 <sub>TypeScript, Electron</sub>
 
 ## Tools
